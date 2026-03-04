@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resto Yummy</title>
+  <link rel="stylesheet" href="bootstrap-5.0.0-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
+</head>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyResto</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <nav class="navbar navbar-dark navbar-expand-lg fixed-top shadow-lg"
+    style="background: linear-gradient(rgba(252, 164, 2, 0.5), rgba(248, 199, 125, 0.445))" data-bs-theme="dark">
+    <div class="container-fluid mx  -5">
+      <a class="navbar-brand" href="#">Resto Yummy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+          <a class="nav-link" href="#">Menu</a>
+          <a class="nav-link" href="#">Keranjang</a>
+          <a class="nav-link disabled" aria-disabled="true">Promo</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!--banner-->
+  <main>
+    <div class="container-fluid banner d-flex align-items-center">
+      <div class="container">
+        <h1 class="text-light text-center display-3" style="font-weight :200;">Welcome In Resto Yummy</h1>
+        <h2 class=" mb-5 text-light text-center display-10" style="font-weight:80;">Opeb Pre-Order</h2>
+      </div>
+    </div>
+  </main>
+  <!--banner penutup-->
+
+  <!-- kategori -->
+  <div class="container-fluid py-5">
+    <div class="container">
+      <div class="row">
+        <!-- kategori -->
+        <div class="col-md-4 col-lg-3 mb-5">
+          <h4>Kategori</h4>
+          <ul class="list-group">
+            <li class="list-group-item active" aria-current="true">Steak Wagyu</li>
+            <li class="list-group-item">Spaghetti Bolognese</li>
+            <li class="list-group-item">Soda Lemon</li>
+            <li class="list-group-item">Sate Ayam</li>
+            <li class="list-group-item">Nasi Goreng Spesial</li>
+          </ul>
+        </div>
+
+        <!-- produk -->
+
+        <div class="col-md-8 col-lg-9">
+          <h4 class="text-center mb-4">semua produk</h4>
+          <div class="row">
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="https://i.pinimg.com/1200x/80/6c/a3/806ca3ed15a477b86e8f159ff5a281d5.jpg" data-lightbox="Daging wagyu" data-title="Wagyu a5">
+                  <img src="https://i.pinimg.com/1200x/80/6c/a3/806ca3ed15a477b86e8f159ff5a281d5.jpg" class="card-img-top" alt="Steak Wagyu" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Steak Wagyu</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 100.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="https://i.pinimg.com/736x/bf/e8/a8/bfe8a88c0b6ac8ee48aed084f97b5c5e.jpg" data-lightbox="Spaghetti" data-title="Spaghetti">
+                  <img src="https://i.pinimg.com/736x/bf/e8/a8/bfe8a88c0b6ac8ee48aed084f97b5c5e.jpg" class="card-img-top" alt="Spaghetti" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Spaghetti Bolognese</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 50.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="minuman.jpg" data-lightbox="soda lemon" data-title="soda lemon">
+                  <img src="minuman.jpg" class="card-img-top" alt="soda lemon" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Soda Lemon</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 35.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="https://i.pinimg.com/736x/a6/8e/c5/a68ec592ddcfad79a8480821a5ab6320.jpg" data-lightbox="sate ayam" data-title="sate ayam">
+                  <img src="https://i.pinimg.com/736x/a6/8e/c5/a68ec592ddcfad79a8480821a5ab6320.jpg" class="card-img-top" alt="sate ayam" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Sate Ayam</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 25.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="Resep-Nasgor-Seafood.webp" data-lightbox="nasi goreng" data-title="nasi goreng">
+                  <img src="Resep-Nasgor-Seafood.webp" class="card-img-top" alt="nasi goreng" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Nasi Goreng Spesial</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 50.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="download (1).jfif" data-lightbox="kentang" data-title="kentang">
+                  <img src="download (1).jfif" class="card-img-top" alt="kentang" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Kentang goreng</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 20.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="Snack platter⭐️.jfif" data-lightbox="mix platter" data-title="mix platter ">
+                  <img src="Snack platter⭐️.jfif" class="card-img-top" alt="mix plater" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Mix platter</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 35.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="Cheesy BBQ Chicken Pizza - Aberdeen's Kitchen.jfif" data-lightbox="pizza" data-title="pizza ">
+                  <img src="Cheesy BBQ Chicken Pizza - Aberdeen's Kitchen.jfif" class="card-img-top" alt="pizza" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Pizza</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 75.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4 mb-3">
+              <div class="card">
+                <a href="Lipton Onion Soup Burger Recipe (1).jfif" data-lightbox="burger" data-title="burger">
+                  <img src="Lipton Onion Soup Burger Recipe (1).jfif" class="card-img-top" alt="burger" />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title text-center text-warning"><strong>Burger</strong></h5>
+                  <p class="card-text text-center">Some quick example text to build on the card title and make up the
+                    bulk of the card's content.</p>
+                  <h4 class="text-center text-warning mb-3">Rp 55.000</h4>
+                  <div class="dropdown text-center">
+                    <button class="btn btn-outline-warning dropdown-toggle w-100" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Selengkapnya</button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#detail.html">Lihat</a>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Beli</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- produk tutup -->
+
+
+            <!-- Pagination-->
+            <nav aria-label="Page navigation example">
+              <ul class="pagination text-center justify-content-center mt-4">
+                <li class="page-item">
+                  <a class="page-link" href="#">Previsious</a>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                  <a class="page-link" href="#">Next</a>
+              </ul>
+            </nav>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+      <!-- Section subscribe -->
+      <div class="container-fluid py-5 footer">
+        <div class="container">
+
+          <h5 class="text-center text-light mb-3">Temui Kami</h5>
+          <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com@username" target="_blank" class="social-icon">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+          <h5 class="text-center text-light mb-1">Subscribe</h5>
+          <p class="text-center text-muted mb-3">untuk informasi tentang promo</p>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6">
+              <div class="input-group">
+                <input type="email" class="form-control" placeholder="Ketikan Email">
+                <button class="btn btn-warning text-light">Subscribe</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--penutup section subscribe-->
+
+      <!-- Section footer -->
+      <footer class="bg-dark text-light py-5" id="footer">
+        <div class="container">
+          <div class="row text-center text-md-start">
+            <div class="col-md-4 mb-3 mb-md-0">
+              <h5 class="fw-bold mb-3">Resto Yummy</h5>
+              <p class="text-light small">Tempat makan nyamann</p>
+            </div>
+            <div class="col-md-4 mb-3 mb-md-0">
+              <h5 class="fw-bold mb-3">Navigasi</h5>
+              <ul class="list-unstyled">
+                <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+                <li><a href="#" class="text-light text-decoration-none">Produk</a></li>
+                <li><a href="#" class="text-light text-decoration-none">Promo</a></li>
+                <li><a href="#" class="text-light text-decoration-none">Reservasi</a></li>
+              </ul>
+            </div>
+            <div class="col-md-4">
+              <h5 class="fw-bold mb-3">Kontak</h5>
+              <ul class="list-unstyled text-light small">
+                <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i> Jl. Raya Blimbing No. 02, Jombang
+                </li>
+                <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i> +62 857 4875 9272</li>
+                <li class="mb-1"><i class="bi bi-envelope-fill me-2"></i> reynasalsa@email.com</li>
+              </ul>
+            </div>
+          </div>
+          <hr class="border-secondary mt-4 mb-3">
+          <p class="text-center text-light small mb-0">
+            &copy; 2026 Resto Yummy . All rights reserved.
+          </p>
+        </div>
+      </footer>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
